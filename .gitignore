@@ -1,0 +1,15 @@
+# results and test footage never go up
+*.mp4
+*.mov
+*.MOV
+*.m4v
+*.wav
+*-broll.md
+*-broll.xml
+*-transcript.json
+*-suggestions.json
+models/
+__pycache__/
+.DS_Store
+CLAUDE.md
+docs/
