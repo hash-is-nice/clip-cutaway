@@ -76,6 +76,10 @@ The pacing rules (keep the first 1.5 seconds clear, 1 to 4 seconds per cutaway) 
 python3 -m unittest discover -s tests -v
 ```
 
+## More tools
+
+- [content-cut](https://github.com/hash-is-nice/content-cut): takes the pauses, ums and stammers out of a talking video. Run it first, then clip-cutaway on the result.
+
 ## Licence
 
 MIT
